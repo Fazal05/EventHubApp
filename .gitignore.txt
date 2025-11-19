@@ -9,7 +9,8 @@
 .cxx
 .DS_Store
 
-# Do not commit Firebase config or keys
+# Do NOT upload firebase keys
 **/google-services.json
+
+# Do not upload keystore
 *.jks
-.keystore
