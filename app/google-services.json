@@ -1,37 +1,26 @@
 {
   "project_info": {
-    "project_number": "230936857860",
-    "firebase_url": "https://b07newproject-default-rtdb.firebaseio.com",
-    "project_id": "b07newproject",
-    "storage_bucket": "b07newproject.appspot.com"
+    "project_number": "716115656414",
+    "project_id": "eventhubproject-ad621",
+    "storage_bucket": "eventhubproject-ad621.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:230936857860:android:f19f49fb9b798bbcde9451",
+        "mobilesdk_app_id": "1:716115656414:android:4519c3664b1e67b88d4c4f",
         "android_client_info": {
           "package_name": "com.example.b07project"
         }
       },
-      "oauth_client": [
-        {
-          "client_id": "230936857860-fqfb51eeisag0b8i4djp5cq9m3nk2rka.apps.googleusercontent.com",
-          "client_type": 3
-        }
-      ],
+      "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyB24aJaN4L0vJUOCdxdy6TasBmQb_3UkDc"
+          "current_key": "AIzaSyCv4v7o1AC5wgHXs0XXvn-FwQoYvzScGZY"
         }
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": [
-            {
-              "client_id": "230936857860-fqfb51eeisag0b8i4djp5cq9m3nk2rka.apps.googleusercontent.com",
-              "client_type": 3
-            }
-          ]
+          "other_platform_oauth_client": []
         }
       }
     }
